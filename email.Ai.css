@@ -1,0 +1,120 @@
+.main_container{
+    background-color: black;
+    padding: 0%;
+    margin: 0%;
+}
+
+
+.icon_back{
+    
+    background-image: linear-gradient(purple,blue);
+    border-radius: 80px;
+    width: 40px;
+}
+
+.first_line{
+    font-size: 14px;
+}
+
+.second_line{
+    font-size: 11px;
+    line-height: 0%;
+}
+
+.search_background{
+    background-color: black;
+}
+
+.search_back{
+    border-radius: 15px;
+    border-color: rgb(80, 85, 85);
+    width: 250px;
+    height: 35px;
+}
+
+.search_button{
+    border-radius: 45px;
+}
+
+#theme-toggle-icon {
+        font-size: 24px;
+        color: #f39c12; /* Example: yellow for sun */
+        cursor: pointer;
+    }
+
+ .dark-mode #theme-toggle-icon {
+        color: #3498db; /* Example: blue for moon in dark mode */
+    }
+
+
+.sidenav {
+  height: 100%;
+  width: 300px;
+  position: fixed;
+  z-index: 1;
+  top: 10;
+  left: 0;
+  background-color: #222c38;
+  overflow-x: 20px;
+  padding-top: 20px;
+}
+
+.left_barheading{
+    color: white;
+    padding-left: 20px;
+    font-size: 20px;
+    font-family: "Arial";
+}
+
+.left_bar_paragraph{
+    color: rgb(96, 104, 104);
+    padding-left: 20px;
+    line-height: 0%;
+}
+
+.firsr_back{
+    padding-left: 20px;
+    margin-top: 35px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    line-height: 0%;
+}
+
+
+.btn-group .button {
+  background-color:#222c38; /* Green */
+  border: 1px solid transparent;
+  color: white;
+  padding: 7px 12px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  width: 240px;
+  display: block;
+  margin-left: 20px;
+  border-radius: 10px;
+  margin-bottom: 1px;
+}
+
+.btn-group .button:not(:last-child) {
+  border-bottom: none; /* Prevent double borders */
+}
+
+.btn-group .button:hover {
+  background-color: #676b67;
+}
+
+.first-button2{
+    margin-top: 35px;
+}
+.fist_inbox{
+    margin-bottom: 10px;
+    height: 20px;
+}
+
+.first_paragraph{
+    color: white;
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
